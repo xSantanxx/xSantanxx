@@ -22,7 +22,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,postgres" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,js,postgres" alt="Tech Stack" />
 </p>
 
 ---
