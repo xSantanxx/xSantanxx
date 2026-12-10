@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&color=FFD700&random=false&width=435&lines=Aspiring+Software+Engineer;React+%7C+Tailwind+%7C+Node.js+Enthusiast;Always+Learning+Something+New!" alt="Animated Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&color=FFD700&random=false&width=435&lines=Aspiring+Software+Engineer;Python+%7C+FastAPI+%7C+Enthusiast;Always+Learning+Something+New!" alt="Animated Typing SVG" />
 </p>
 
 ---
